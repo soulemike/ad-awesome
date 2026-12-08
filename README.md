@@ -78,6 +78,7 @@
 - [AD Technical Reference Collection](https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2003/cc780036(v=ws.10))
 - [AD Ultimate Reading Collection](https://learn.microsoft.com/en-us/archive/technet-wiki/20964.active-directory-ultimate-reading-collection)
 - [ADACLScanner](https://github.com/canix1/ADACLScanner)
+- [ADhammer](https://github.com/icedracon/adhammer)
 - [AD-permissions](https://github.com/ANSSI-FR/AD-permissions)
 - [ADRecon](https://github.com/adrecon/ADRecon)
 - [ADSec PowerShell](https://github.com/PSSecTools/ADSec)
