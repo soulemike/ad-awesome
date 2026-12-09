@@ -118,6 +118,7 @@
 - [Untrusted Regions](https://www.youtube.com/watch?v=Tf40Y-qrUYE)
 - [Visual Auditing](https://github.com/dmrellan/Visual-Auditing-Security-Workbook-with-Microsoft-Sentinel)
 - [Windows Event Forwarding](https://github.com/PSSecTools/WindowsEventForwarding)
+- [ZeroLog Policy Converter](https://github.com/ZerologCH/policy-converter)
 
 ## Entra
 
